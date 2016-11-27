@@ -1,0 +1,3 @@
+- maybe:
+  - use directory size as default size, so you can have many things as ramdisks (like multiple traces)
+  - specify any number of directories instead of just one
